@@ -1,0 +1,6 @@
+export enum WineStatus {
+  PRODUCED = "PRODUCED",
+  IN_TRANSIT = "IN_TRANSIT",
+  RETAIL = "RETAIL",
+  CONSUMED = "CONSUMED",
+}

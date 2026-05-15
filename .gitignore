@@ -1,0 +1,13 @@
+# Hyperledger Fabric local samples/network
+fabric-samples/
+
+# Fabric generated artifacts
+*.tar.gz
+channel-artifacts/
+organizations/
+system-genesis-block/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
